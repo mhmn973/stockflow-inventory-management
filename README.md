@@ -1,4 +1,4 @@
-\# StockFlow – Inventory Management System
+# StockFlow – Inventory Management System
 
 
 
@@ -6,45 +6,45 @@ A full-stack inventory management system designed to help businesses manage prod
 
 
 
-\## Technologies
+## Technologies
 
 
 
-\- Java 21
+- Java 21
 
-\- Spring Boot
+- Spring Boot
 
-\- React
+- React
 
-\- JavaScript
+- JavaScript
 
-\- PostgreSQL
+- PostgreSQL
 
-\- Git and GitHub
-
-
-
-\## Features
+- Git and GitHub
 
 
 
-\- Product management
-
-\- Inventory tracking
-
-\- Stock-in and stock-out transactions
-
-\- Supplier management
-
-\- Low-stock notifications
-
-\- Dashboard and analytics
-
-\- User authentication and authorization
+## Features
 
 
 
-\## Project Structure
+- Product management
+
+- Inventory tracking
+
+- Stock-in and stock-out transactions
+
+- Supplier management
+
+- Low-stock notifications
+
+- Dashboard and analytics
+
+- User authentication and authorization
+
+
+
+## Project Structure
 
 
 
@@ -66,7 +66,7 @@ StockFlow/
 
 
 
-\## Development Status
+## Development Status
 
 
 
@@ -74,7 +74,7 @@ Currently under development.
 
 
 
-\## Author
+## Author
 
 
 
